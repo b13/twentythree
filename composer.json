@@ -2,7 +2,6 @@
 	"name": "b13/twentythree",
 	"description": "Provides an online media provider for the TwentyThree Video Marketing Platform",
 	"type": "typo3-cms-extension",
-	"homepage": "https://b13.com",
 	"license": "GPL-2.0-or-later",
 	"keywords": [
 		"TYPO3",
@@ -16,6 +15,12 @@
 			"email": "oliver.bartsch@b13.com"
 		}
 	],
+	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=twentythree",
+	"support": {
+		"docs": "https://github.com/b13/twentythree#readme",
+		"issues": "https://github.com/b13/twentythree/issues",
+		"source": "https://github.com/b13/twentythree"
+	},
 	"require": {
 		"php": ">=7.4.0",
 		"typo3/cms-core": "^11.5 || ^12.4 || ^13.4",
